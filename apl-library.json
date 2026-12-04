@@ -1,0 +1,20 @@
+{
+  "name": "lpips",
+  "package": "lpips",
+  "version": "1.0.0",
+  "title": "مكتبة lpips — مكتبة lpips للغة APL للغة APL",
+  "description": "مكتبة lpips للغة APL. كلمات عربية للغة APL تلف حزمة lpips.",
+  "entry": "lpips_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lpips"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lpips"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lpips"
+}
